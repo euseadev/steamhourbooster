@@ -161,9 +161,7 @@ pm2 delete steam-booster  # Uygulamayı PM2'den kaldırır
 
 ## 🤝 Katkıda Bulunma
 
-Katkılarınızı bekliyoruz! Lütfen bir pull request göndermeden önce bir issue açın.
-
-1. Repoyu forklayın
+1. Repoyu forklayın (https://github.com/euseadev/steamhourbooster)
 2. Yeni bir branch oluşturun (`git checkout -b feature/amazing-feature`)
 3. Değişikliklerinizi commit edin (`git commit -m 'Add some amazing feature'`)
 4. Branch'inizi push edin (`git push origin feature/amazing-feature`)
