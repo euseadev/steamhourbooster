@@ -1,0 +1,18 @@
+{
+  "name": "steamhourbooster",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "inquirer": "^8.2.4",
+    "node-fetch": "^3.3.2",
+    "steam-totp": "^2.1.2",
+    "steam-user": "^5.2.3"
+  }
+}

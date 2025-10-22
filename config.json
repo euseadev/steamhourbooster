@@ -1,0 +1,10 @@
+{
+  "accounts": [
+    {
+      "username": "example",
+      "password": "example",
+      "sharedSecret": "3X4MPL3",
+      "games": [730]
+    }
+  ]
+}
